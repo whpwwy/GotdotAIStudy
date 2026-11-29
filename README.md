@@ -12,14 +12,15 @@
 
 ## 文章统计
 
-- 累计文章：**19** 篇
-- 最新更新：**2026-11-29**
-- 文章文件数：**19** 个
+- 累计文章：**20** 篇
+- 最新更新：**2026-11-30**
+- 文章文件数：**20** 个
 
 ## 最新文章
 
 | 日期 | 标题 | 主题关键词 | 文件 |
 |---|---|---|---|
+| 2026-11-30 | Godot 4 大规模 AI 性能优化：用时间切片与 AI LOD 稳住帧率 | AI 性能优化, 时间切片, Time Slicing, AI LOD, 分帧更新, 帧预算, 轮转调度, Time.get_ticks_usec | articles/2026-11-30-godot-ai-time-slicing-lod.md |
 | 2026-11-29 | Godot 4 编队 AI 实战：用匈牙利算法为单位分配不冲突的队形槽位 | Formation, 编队 AI, Slot Assignment, 槽位分配, Hungarian Algorithm, 匈牙利算法, 代价矩阵, 最优指派, 切换惩罚 | articles/2026-11-29-godot-formation-hungarian-assignment.md |
 | 2026-11-28 | Godot 4 AI Director 实战：用玩家强度与动态难度做出张弛节奏 | AI Director, 动态难度调整, DDA, 玩家强度, 节奏控制, Build Up, Peak Fade, Relax, 主动式调整 | articles/2026-11-28-godot-ai-director-dynamic-difficulty.md |
 | 2026-11-27 | Godot 4 对抗搜索实战：用 Negamax 与 Alpha-Beta 剪枝打造四子棋 AI | Minimax, Negamax, Alpha-Beta Pruning, 对抗搜索, 极大极小, 四子棋, Connect Four, 着法排序, 深度限制 | articles/2026-11-27-godot-negamax-alpha-beta-connect-four.md |

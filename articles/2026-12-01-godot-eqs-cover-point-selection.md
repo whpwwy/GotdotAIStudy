@@ -464,7 +464,7 @@ func query_best_cover() -> Variant:
 - [Unreal Engine：Environment Query System Quick Start](https://dev.epicgames.com/documentation/en-us/unreal-engine/environment-query-system-quick-start)：以“找掩体、找补给”为例的完整流程。[cite:3]
 - [Godot Q&A：How to detect cover places at 3D scenes?](https://godotengine.org/qa/75796/how-to-detect-cover-places-at-3d-scenes)：用射线判断掩体与可见性的社区讨论。[cite:4]
 - [Godot 官方文档：PhysicsDirectSpaceState2D](https://docs.godotengine.org/en/stable/classes/class_physicsdirectspacestate2d.html)：`intersect_ray`、`intersect_point` 的参数与返回值。
-- [Godot 官方文档：2D 与 3D 物理射线查询](https://docs.godotengine.org/en/stable/tutorials/physics/ray-casting.html)：射线查询的通用用法，便于把示例迁移到 3D。
+- [Godot 官方文档：PhysicsRayQueryParameters2D](https://docs.godotengine.org/en/stable/classes/class_physicsrayqueryparameters2d.html)：射线查询参数对象，便于对照 3D 版本迁移。
 
 ---
 

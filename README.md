@@ -12,14 +12,15 @@
 
 ## 文章统计
 
-- 累计文章：**21** 篇
-- 最新更新：**2026-12-01**
-- 文章文件数：**21** 个
+- 累计文章：**22** 篇
+- 最新更新：**2026-12-02**
+- 文章文件数：**22** 个
 
 ## 最新文章
 
 | 日期 | 标题 | 主题关键词 | 文件 |
 |---|---|---|---|
+| 2026-12-02 | Godot 4 局部避障实战：用 RVO2 / ORCA 让 NPC 群体互不穿模 | 局部避障, Local Avoidance, RVO2, ORCA, 速度障碍, 互惠避障, NavigationObstacle2D, avoidance_layers, 人群模拟 | articles/2026-12-02-godot-local-avoidance-rvo2-orca.md |
 | 2026-12-01 | Godot 4 环境查询系统（EQS）实战：让敌人自己算出最佳掩体站位 | EQS, 环境查询系统, Environment Query System, Generator 生成器, Test 评分, 候选点采样, 掩体点选择, 归一化, 加权评分 | articles/2026-12-01-godot-eqs-cover-point-selection.md |
 | 2026-11-30 | Godot 4 大规模 AI 性能优化：用时间切片与 AI LOD 稳住帧率 | AI 性能优化, 时间切片, Time Slicing, AI LOD, 分帧更新, 帧预算, 轮转调度, Time.get_ticks_usec | articles/2026-11-30-godot-ai-time-slicing-lod.md |
 | 2026-11-29 | Godot 4 编队 AI 实战：用匈牙利算法为单位分配不冲突的队形槽位 | Formation, 编队 AI, Slot Assignment, 槽位分配, Hungarian Algorithm, 匈牙利算法, 代价矩阵, 最优指派, 切换惩罚 | articles/2026-11-29-godot-formation-hungarian-assignment.md |

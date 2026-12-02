@@ -12,14 +12,15 @@
 
 ## 文章统计
 
-- 累计文章：**22** 篇
-- 最新更新：**2026-12-02**
-- 文章文件数：**22** 个
+- 累计文章：**23** 篇
+- 最新更新：**2026-12-03**
+- 文章文件数：**23** 个
 
 ## 最新文章
 
 | 日期 | 标题 | 主题关键词 | 文件 |
 |---|---|---|---|
+| 2026-12-03 | Godot 4 AI 预判射击实战：用弹道解算让敌人打中移动目标 | 预判射击, 目标提前量, 弹道解算, Projectile Prediction, Target Leading, 拦截点, 二次方程, 移动目标瞄准, Aiming AI | articles/2026-12-03-godot-predictive-aiming-target-leading.md |
 | 2026-12-02 | Godot 4 局部避障实战：用 RVO2 / ORCA 让 NPC 群体互不穿模 | 局部避障, Local Avoidance, RVO2, ORCA, 速度障碍, 互惠避障, NavigationObstacle2D, avoidance_layers, 人群模拟 | articles/2026-12-02-godot-local-avoidance-rvo2-orca.md |
 | 2026-12-01 | Godot 4 环境查询系统（EQS）实战：让敌人自己算出最佳掩体站位 | EQS, 环境查询系统, Environment Query System, Generator 生成器, Test 评分, 候选点采样, 掩体点选择, 归一化, 加权评分 | articles/2026-12-01-godot-eqs-cover-point-selection.md |
 | 2026-11-30 | Godot 4 大规模 AI 性能优化：用时间切片与 AI LOD 稳住帧率 | AI 性能优化, 时间切片, Time Slicing, AI LOD, 分帧更新, 帧预算, 轮转调度, Time.get_ticks_usec | articles/2026-11-30-godot-ai-time-slicing-lod.md |

@@ -12,14 +12,15 @@
 
 ## 文章统计
 
-- 累计文章：**25** 篇
-- 最新更新：**2026-12-05**
-- 文章文件数：**25** 个
+- 累计文章：**26** 篇
+- 最新更新：**2026-12-06**
+- 文章文件数：**26** 个
 
 ## 最新文章
 
 | 日期 | 标题 | 主题关键词 | 文件 |
 |---|---|---|---|
+| 2026-12-06 | Godot 4 Jump Point Search 实战：用跳点搜索把网格寻路提速 | Jump Point Search, JPS, 跳跃点搜索, 跳点, 强制邻居, 路径对称, 网格寻路, GDScript A* | articles/2026-12-06-godot-jump-point-search.md |
 | 2026-12-05 | Godot 4 Context Steering 实战：用兴趣 / 危险方向图让敌人丝滑避障 | context steering, 上下文转向, interest map, danger map, 方向槽, 避障, RayCast2D, 死锁避免, 转向行为 | articles/2026-12-05-godot-context-steering.md |
 | 2026-12-04 | Godot 4 模糊逻辑 AI 实战：用隶属度与规则库让敌人做出「连续」决策 | 模糊逻辑, Fuzzy Logic, 隶属函数, 隶属度, 模糊化, 模糊推理, 去模糊化, 语言变量 | articles/2026-12-04-godot-fuzzy-logic-ai.md |
 | 2026-12-03 | Godot 4 AI 预判射击实战：用弹道解算让敌人打中移动目标 | 预判射击, 目标提前量, 弹道解算, Projectile Prediction, Target Leading, 拦截点, 二次方程, 移动目标瞄准, Aiming AI | articles/2026-12-03-godot-predictive-aiming-target-leading.md |

@@ -12,14 +12,15 @@
 
 ## 文章统计
 
-- 累计文章：**28** 篇
-- 最新更新：**2026-12-08**
-- 文章文件数：**28** 个
+- 累计文章：**29** 篇
+- 最新更新：**2026-12-09**
+- 文章文件数：**29** 个
 
 ## 最新文章
 
 | 日期 | 标题 | 主题关键词 | 文件 |
 |---|---|---|---|
+| 2026-12-09 | Godot 4 情绪 AI 实战：用 OCC 评估理论与 PAD 三维情绪给 NPC 装上脾气 | 情绪AI, 情感计算, Affective Computing, OCC 评估理论, PAD 三维情绪, 人格模型 Big Five, 情绪衰减, 心情 mood, 行为调制 | articles/2026-12-09-godot-emotion-occ-pad-ai.md |
 | 2026-12-08 | Godot 4 包容架构（Subsumption Architecture）实战：用分层行为与抑制信号做涌现式敌人 AI | 包容架构, Subsumption Architecture, 分层行为, 行为抑制, 行为禁止, 反应式 AI, 涌现行为, 优先级仲裁 | articles/2026-12-08-godot-subsumption-architecture-ai.md |
 | 2026-12-07 | Godot 4 智能物件（Smart Objects）实战：让场景里的物件自己教 NPC 怎么用 | Smart Objects, 智能物件, Affordance, 可交互物件, 需求驱动 AI, 槽位预约, Slot Reservation, 数据驱动 AI, 环境智能, NPC 交互 | articles/2026-12-07-godot-smart-objects-affordance-ai.md |
 | 2026-12-06 | Godot 4 Jump Point Search 实战：用跳点搜索把网格寻路提速 | Jump Point Search, JPS, 跳跃点搜索, 跳点, 强制邻居, 路径对称, 网格寻路, GDScript A* | articles/2026-12-06-godot-jump-point-search.md |

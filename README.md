@@ -12,14 +12,15 @@
 
 ## 文章统计
 
-- 累计文章：**31** 篇
-- 最新更新：**2026-12-11**
-- 文章文件数：**31** 个
+- 累计文章：**32** 篇
+- 最新更新：**2026-12-12**
+- 文章文件数：**32** 个
 
 ## 最新文章
 
 | 日期 | 标题 | 主题关键词 | 文件 |
 |---|---|---|---|
+| 2026-12-12 | Godot 4 任意角度寻路实战：用 Theta* 把锯齿网格路径拉成直线 | Theta*, Any-Angle Pathfinding, 任意角度寻路, 视线检查 Line of Sight, supercover 超覆盖遍历, 路径平滑, 路径拉直, 八方向 A* | articles/2026-12-12-godot-theta-star-any-angle-pathfinding.md |
 | 2026-12-11 | Godot 4 HPA* 分层寻路实战：用「簇 + 入口」抽象图给大世界网格寻路提速 | HPA*, 分层寻路, Hierarchical Pathfinding, 抽象图, 簇 cluster, 入口 entrance, 大世界网格寻路, 两阶段搜索 | articles/2026-12-11-godot-hpa-star-hierarchical-pathfinding.md |
 | 2026-12-10 | Godot 4 多智能体任务协商实战：用 Contract Net Protocol 让 NPC 自主竞标与协作 | 多智能体系统, Contract Net Protocol, CNP, 合同网协议, 任务协商, 动态任务分配, 招标竞标, Manager, Contractor | articles/2026-12-10-godot-contract-net-task-allocation.md |
 | 2026-12-09 | Godot 4 情绪 AI 实战：用 OCC 评估理论与 PAD 三维情绪给 NPC 装上脾气 | 情绪AI, 情感计算, Affective Computing, OCC 评估理论, PAD 三维情绪, 人格模型 Big Five, 情绪衰减, 心情 mood, 行为调制 | articles/2026-12-09-godot-emotion-occ-pad-ai.md |
